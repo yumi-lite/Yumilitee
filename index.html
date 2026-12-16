@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Clarity Evaluations · Documentation | Education | Virtual Support | Research Hub</title>
+    <meta name="description" content="Clarity Evaluations — Independent platform for specialized documentation, interactive education, dedicated virtual support, and a comprehensive world-class research hub with advanced tools and databases.">
+    <meta name="theme-color" content="#0a0f1a">
+    <link rel="stylesheet" href="kkweerax.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="dashboard-body">
+
+<!-- ==========================================================================
+   WELCOME OVERLAY — WARM GREETING BEFORE SITE ENTRY
+   ========================================================================== -->
+<div id="welcome-overlay" class="welcome-overlay">
+    <div class="welcome-card">
+        <div class="welcome-logo-spin">
+            <img src="clarity.png" alt="Clarity Evaluations" class="welcome-logo-img">
+        </div>
+        <h1 class="welcome-title">Welcome to <span>Clarity Evaluations</span></h1>
+        <p class="welcome-subtitle">Independent · Documentation · Education · Virtual Support · Research</p>
+        <p class="welcome-message">We've evolved. Explore our new specialized ecosystem built for your success.</p>
+        <button id="welcome-enter-btn" class="welcome-enter-btn">
+            <span>Enter Platform</span>
+            <i class="fas fa-arrow-right"></i>
+        </button>
+        <p class="welcome-skip" id="welcome-skip-text">Tap anywhere to skip</p>
+    </div>
+</div>
+
+<!-- ==========================================================================
+   TOP APP BAR — ALL WORDS FULLY VISIBLE
+   ========================================================================== -->
+<header class="top-app-bar">
+    <!-- Row 1: Logo + Full Brand Name -->
+    <div class="hdr-row-1">
+        <img src="clarity.png" alt="Clarity" class="hdr-logo-img">
+        <span class="hdr-full-brand">Clarity<span class="hdr-full-brand-blue">Evaluations</span></span>
+    </div>
+
+    <!-- Row 2: Stats + Clarity-Lite + Three Dashes -->
+    <div class="hdr-row-2">
+        <span class="hdr-stat hdr-stat-live">
+            <span class="hdr-live-dot"></span> Live
+        </span>
+        <span class="hdr-stat hdr-stat-slots">
+            🔥 <strong id="header-slot-count">--</strong> slots
+        </span>
+        <span class="hdr-stat hdr-stat-online">
+            <span id="header-online-count">--</span> online
+        </span>
+        <a href="#clarity-lite" class="hdr-lite-full" id="clarity-lite-nav-btn">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Clarity-Lite</span>
+            <span class="hdr-lite-tag">Student</span>
+        </a>
+        <button class="hdr-menu-btn" id="hamburger-menu-btn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+        <!-- Row 3: Search Bar -->
+    <div class="hdr-row-3">
+        <div class="hdr-search-bar" id="search-container">
+            <i class="fas fa-search"></i>
+           <input type="text" id="search-input" placeholder="Search anything..." autocomplete="off">
+           <button id="search-clear" class="search-clear-x" style="display:none;">✕</button>
+                   </div>
+        <div id="search-dropdown" class="search-dropdown-results" style="display:none;"></div>
+    </div>
+</header>
+
+
+
+<!-- ==========================================================================
+   SLIDE-OUT HAMBURGER MENU PANEL
+   ========================================================================== -->
+<div id="hamburger-menu-panel" class="hamburger-menu-panel">
+    <div class="hamburger-menu-backdrop" id="hamburger-backdrop"></div>
+    <div class="hamburger-menu-content">
+        <div class="hamburger-menu-header">
+            <img src="clarity.png" alt="Clarity" class="hamburger-menu-logo">
+            <h3>Clarity Evaluations</h3>
+            <button class="hamburger-close-btn" id="hamburger-close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <nav class="hamburger-menu-nav">
+            <a href="#" class="hamburger-menu-item" data-section="home">
+                <img src="clarity.png" alt="" class="hamburger-item-icon">
+                <span>Home</span>
+                <i class="fas fa-chevron-right"></i>
+            </a>
+            <a href="#" class="hamburger-menu-item" data-section="terms">
+                <i class="fas fa-file-contract"></i>
+                <span>Terms of Service</span>
+                <i class="fas fa-chevron-right"></i>
+            </a>
+            <a href="#" class="hamburger-menu-item" data-section="privacy">
+                <i class="fas fa-shield-alt"></i>
+                <span>Privacy Policy</span>
+                <i class="fas fa-chevron-right"></i>
+            </a>
+            <a href="#" class="hamburger-menu-item" data-section="contact">
+                <i class="fas fa-envelope"></i>
+                <span>Contact Us</span>
+                <i class="fas fa-chevron-right"></i>
+            </a>
+        </nav>
+        <div class="hamburger-menu-footer">
+            <p>&copy; 2026 Clarity Evaluations</p>
+            <p class="hamburger-footer-tagline">Committed to Thrive</p>
+        </div>
+    </div>
+</div>
+
+<!-- ==========================================================================
+   MAIN DASHBOARD CONTENT — TABBED INTERFACE
+   ========================================================================== -->
+<main class="dashboard-main">
+
+    <!-- ======================================================================
+     TAB PANEL: HOME — HERO & OVERVIEW
+     ====================================================================== -->
+    <section id="tab-home" class="tab-panel active">
+        <!-- Hero Card -->
+        <div class="content-card hero-dashboard-card reveal">
+            <div class="card-badge badge-independence">
+                <i class="fas fa-shield-alt"></i> Fully Independent · Formerly Under KweeraX LLC
+            </div>
+            <h1 class="dashboard-hero-title">
+                Specialized <span class="text-accent">Documentation</span>, Education &amp; <span class="text-accent">Research Ecosystem</span>
+            </h1>
+            <p class="dashboard-hero-desc">
+                Clarity Evaluations has transformed from limited student-based service into a complete independent ecosystem. We now deliver professional documentation services, an interactive education platform with structured courses, dedicated virtual support for administrative tasks, and a comprehensive research hub equipped with advanced tools and databases — all operating as a fully independent entity.
+            </p>
+            <div class="hero-action-chips">
+                <a href="#" class="chip-primary" data-nav="documentation"><i class="fas fa-file-alt"></i> Documentation</a>
+                <a href="#" class="chip-outline" data-nav="education"><i class="fas fa-graduation-cap"></i> Education</a>
+                <a href="#" class="chip-outline" data-nav="virtual-support"><i class="fas fa-headset"></i> Support</a>
+                <a href="#" class="chip-outline" data-nav="research"><i class="fas fa-flask"></i> Research Hub</a>
+            </div>
+        </div>
+
+        <!-- Migration Notice -->
+        <div class="content-card migration-compact-card reveal">
+            <div class="migration-row">
+                <div class="migration-icon-box"><i class="fas fa-sync-alt fa-spin"></i></div>
+                <div class="migration-info">
+                    <h3>SYSTEM UPDATE: Strategic Migration &amp; Rebranding</h3>
+                    <p>We are becoming fully independent from KweeraX LLC. Planned site shutdown: <strong>Sat 13th – Sun 14th June</strong>.</p>
+                    <div class="shutdown-notice-compact">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span><strong>PLANNED SITE SHUTDOWN:</strong> Saturday 13th June – Sunday 14th June, 2026</span>
+                    </div>
+                    <p class="urgent-line">Urgent support: <a href="mailto:nasasiraelias@outlook.com">nasasiraelias@outlook.com</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dual Entity -->
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Independent Entities Will Pursue</h2>
+            </div>
+            <div class="dual-entity-row">
+                <div class="content-card entity-card clarity-entity">
+                    <div class="entity-header">
+                        <img src="clarity.png" alt="Clarity" class="entity-icon-img">
+                        <div><h4>CLARITY EVALUATIONS</h4><span class="entity-subtitle">Post-Migration</span></div>
+                    </div>
+                    <ul class="entity-list">
+                        <li><i class="fas fa-check-circle"></i> Comprehensive Specialized Documentation</li>
+                        <li><i class="fas fa-check-circle"></i> Dedicated Education Platform</li>
+                        <li><i class="fas fa-check-circle"></i> Virtual Support & Admin Solutions</li>
+                        <li><i class="fas fa-check-circle"></i> Comprehensive Research Hub</li>
+                    </ul>
+                </div>
+                <div class="content-card entity-card kweerax-entity">
+                    <div class="entity-header">
+                        <i class="fas fa-bolt entity-icon-fallback"></i>
+                        <div><h4>KWEERAX LLC</h4><span class="entity-subtitle">Post-Migration</span></div>
+                    </div>
+                    <ul class="entity-list">
+                        <li><i class="fas fa-check-circle"></i> Advanced Electrical Engineering</li>
+                        <li><i class="fas fa-check-circle"></i> Project Management & Site Works</li>
+                        <li><i class="fas fa-check-circle"></i> R&D in Electronics and power Infrastructure</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Stats Row -->
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Platform Overview</h2>
+            </div>
+            <div class="stats-mini-grid">
+                <div class="content-card stat-mini-card">
+                    <div class="stat-mini-icon"><i class="fas fa-file-alt"></i></div>
+                    <div class="stat-mini-num">2,000+</div>
+                    <div class="stat-mini-label">Documents Delivered</div>
+                </div>
+                <div class="content-card stat-mini-card">
+                    <div class="stat-mini-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="stat-mini-num">4</div>
+                    <div class="stat-mini-label">Course Tracks</div>
+                </div>
+                <div class="content-card stat-mini-card">
+                    <div class="stat-mini-icon"><i class="fas fa-headset"></i></div>
+                    <div class="stat-mini-num">Quickest </div>
+                    <div class="stat-mini-label">Virtual Support</div>
+                </div>
+                <div class="content-card stat-mini-card">
+                    <div class="stat-mini-icon"><i class="fas fa-database"></i></div>
+                    <div class="stat-mini-num">50+</div>
+                    <div class="stat-mini-label">Research Tools</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Behind Clarity -->
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Behind Clarity Evaluations</h2>
+            </div>
+            <div class="team-compact-row">
+                <div class="content-card team-compact-card">
+                    <div class="team-avatar-box"><img src="nasa.jpg" alt="NASASIRA ELIAS" class="team-avatar-img"></div>
+                    <div class="team-compact-info">
+                        <h4>NASASIRA ELIAS</h4>
+                        <span class="team-role-tag">Principal</span>
+                        <p class="team-compact-bio">Directs overall operations, compliance standards, and final verification reviews.</p>
+                    </div>
+                </div>
+                <div class="content-card team-compact-card">
+                    <div class="team-avatar-box"><img src="alozious.jpg" alt="NABAASA ALOZIOUS" class="team-avatar-img"></div>
+                    <div class="team-compact-info">
+                        <h4>NABAASA ALOZIOUS</h4>
+                        <span class="team-role-tag">CTO</span>
+                        <p class="team-compact-bio">Manages the structural processing engine and automated formatting pipelines.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+     TAB PANEL: DOCUMENTATION
+     ====================================================================== -->
+    <section id="tab-documentation" class="tab-panel">
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Specialized Documentation Services</h2>
+                <span class="section-label-badge">Professional Grade</span>
+            </div>
+        </div>
+
+        <!-- Documentation Service Cards -->
+        <div class="services-icon-grid reveal">
+            <div class="service-icon-card">
+              <div class="service-icon-circle"><i class="fas fa-keyboard"></i></div>
+               <h4>Data Entry &amp; Typing</h4>
+               <p>Upload handwritten notes, scanned documents, or any physical paperwork — we convert them into clean, editable soft copies (Word, PDF, Excel) with speed and accuracy.</p>
+               <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations%2C%20I%20have%20handwritten%20documents%20I%20need%20typed%20into%20soft%20copy." target="_blank" class="service-inline-link">
+                <i class="fab fa-whatsapp"></i> Order Now <i class="fas fa-arrow-right"></i>
+               </a>
+            </div>
+            <div class="service-icon-card">
+                <div class="service-icon-circle"><i class="fas fa-file-contract"></i></div>
+                <h4>Project Reports</h4>
+                <p>Comprehensive engineering and business project reports formatted to global standards with precise typesetting, proper margins, and professional layout.</p>
+                <a href="#clarity-lite" class="service-inline-link" data-nav="clarity-lite">Order Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-icon-card">
+                <div class="service-icon-circle"><i class="fas fa-pen-fancy"></i></div>
+                <h4>Technical Writing</h4>
+                <p>Clear, precise technical documentation including user manuals, specifications, and engineering proposals with accurate terminology and structured formatting.</p>
+                <a href="#clarity-lite" class="service-inline-link" data-nav="clarity-lite">Get Started <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-icon-card">
+                <div class="service-icon-circle"><i class="fas fa-file-alt"></i></div>
+                <h4>Academic Manuscripts</h4>
+                <p>Thesis, dissertations, and research papers formatted to APA, Harvard, IEEE, and other citation standards with automated referencing and bibliography.</p>
+                <a href="#clarity-lite" class="service-inline-link" data-nav="clarity-lite">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+
+            <div class="service-icon-card">
+                <div class="service-icon-circle"><i class="fas fa-briefcase"></i></div>
+                <h4>Business Documentation</h4>
+                <p>Professional business proposals, company profiles, policy documents, and administrative reports tailored to your organizational requirements.</p>
+                <a href="#clarity-lite" class="service-inline-link" data-nav="clarity-lite">Inquire <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Documentation Checklist -->
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">What We Format & Verify</h2>
+            </div>
+            <div class="checklist-card-grid">
+                <div class="checklist-mini-card"><i class="fas fa-check"></i> <span><strong>Prof-Formatting (APA/Harvard/IEEE):</strong> Standard margins, justified text, font styles, exact spacing.</span></div>
+                <div class="checklist-mini-card"><i class="fas fa-check"></i> <span><strong>Diagrams & GANTT Charts:</strong>Technical and non-technical diagrams aligned within page margins, organized data tables.</span></div>
+                <div class="checklist-mini-card"><i class="fas fa-check"></i> <span><strong>Literature Review & Citations:</strong> Proper in-text citations and cross-referencing.</span></div>
+                <div class="checklist-mini-card"><i class="fas fa-check"></i> <span><strong>References & Appendices:</strong> Automated bibliography listing every source cited.</span></div>
+                <div class="checklist-mini-card"><i class="fas fa-check"></i> <span><strong>Equation Editor:</strong> Complex math, physics, and engineering formulas typed professionally.</span></div>
+                <div class="checklist-mini-card"><i class="fas fa-check"></i> <span><strong>Document Structure:</strong> Auto table of contents, lists of figures, page numbering, cross-referencing.</span></div>
+                <div class="checklist-mini-card"><i class="fas fa-check"></i> <span><strong>Field-Specific Terminology:</strong> Professional language unique to your exact field</span></div>
+                <div class="checklist-mini-card"><i class="fas fa-check"></i> <span><strong>Plagiarism-Free Guarantee:</strong> Every document is custom-written and unique to your work.</span></div>
+            </div>
+        </div>
+
+        <!-- Sample Gallery -->
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Sample Pages Gallery</h2>
+                <span class="section-label-badge">Click to Enlarge</span>
+            </div>
+            <div class="gallery-scroll-row">
+                <div class="gallery-thumb-item"><img src="image 1.jpg" alt="Sample 1" class="gallery-thumb-img"></div>
+                <div class="gallery-thumb-item"><img src="image 2.jpg" alt="Sample 2" class="gallery-thumb-img"></div>
+                <div class="gallery-thumb-item"><img src="image 3.jpg" alt="Sample 3" class="gallery-thumb-img"></div>
+                <div class="gallery-thumb-item"><img src="image 4.jpg" alt="Sample 4" class="gallery-thumb-img"></div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+     TAB PANEL: EDUCATION
+     ====================================================================== -->
+    <section id="tab-education" class="tab-panel">
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Education Platform</h2>
+                <span class="section-label-badge">Launching 2026</span>
+            </div>
+        </div>
+
+        <div class="education-card-grid reveal">
+            <div class="content-card edu-dash-card">
+            <div class="edu-icon-circle"><i class="fas fa-pencil-ruler"></i></div>
+                <h4>Examinations for Teachers</h4>
+                <p>Upload your handwritten exam drafts and we typeset them into professional, print-ready papers — formatted, numbered, and structured perfectly for your students.</p>
+                <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations%2C%20I%20need%20examination%20papers%20typed%20from%20my%20handwritten%20drafts." target="_blank" class="support-pill-link">
+               <i class="fab fa-whatsapp"></i> Order Now
+              </a>
+            </div>
+
+            <div class="content-card edu-dash-card">
+               <div class="edu-icon-circle"><i class="fas fa-book-open"></i></div>
+               <h4>Request Academic Documents</h4>
+               <p><strong>Primary:</strong> Schemes of work, lesson notes, revision questions — all subjects.<br>
+               <strong>Secondary:</strong> Physics &amp; Mathematics notes and revision questions. For other subjects, contact us for availability.</p>
+               <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations%2C%20I%20would%20like%20to%20request%20academic%20documents%20(schemes%2Fnotes%2Frevision)." target="_blank" class="support-pill-link">
+               <i class="fab fa-whatsapp"></i> Order Now
+               </a>
+            </div>
+
+           <div class="content-card edu-dash-card">
+              <div class="edu-icon-circle"><i class="fas fa-brain"></i></div>
+              <h4>Revision Question Banks</h4>
+              <p>Ready-to-use revision question sets with structured answer keys for O-Level and A-Level Physics and Mathematics. Save hours of preparation time.</p>
+              <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations%2C%20I%20need%20revision%20question%20banks%20for%20Physics%20or%20Mathematics." target="_blank" class="support-pill-link">
+             <i class="fab fa-whatsapp"></i> Order Now
+             </a>
+           </div>
+            <div class="content-card edu-dash-card">
+                <div class="edu-icon-circle"><i class="fas fa-pen-fancy"></i></div>
+                <h4>Academic Writing Mastery</h4>
+                <p>Master APA, Harvard, and IEEE formatting from scratch. Produce publication-ready reports with confidence and precision. Includes practical exercises and real-world examples.</p>
+                <span class="edu-coming-badge">Coming Q3 2026</span>
+            </div>
+            <div class="content-card edu-dash-card">
+                <div class="edu-icon-circle"><i class="fas fa-chart-bar"></i></div>
+                <h4>Data Visualization & Reporting</h4>
+                <p>Learn to create professional charts, GANTT timelines, and technical diagrams for engineering and business documentation using industry-standard tools.</p>
+                <span class="edu-coming-badge">Coming Q3 2026</span>
+            </div>
+            <div class="content-card edu-dash-card">
+                <div class="edu-icon-circle"><i class="fas fa-search"></i></div>
+                <h4>Research Methodology</h4>
+                <p>Understand literature reviews, citation management, ethical research practices, and advanced search strategies for academic and professional success.</p>
+                <span class="edu-coming-badge">Coming Q4 2026</span>
+            </div>
+            <div class="content-card edu-dash-card">
+                <div class="edu-icon-circle"><i class="fas fa-laptop-code"></i></div>
+                <h4>Technical Writing for Engineers</h4>
+                <p>Specialized training in writing clear, precise technical documentation, user manuals, specifications, and engineering project proposals.</p>
+                <span class="edu-coming-badge">Coming Q4 2026</span>
+            </div>
+            <div class="content-card edu-dash-card">
+                <div class="edu-icon-circle"><i class="fas fa-users"></i></div>
+                <h4>Collaborative Research Skills</h4>
+                <p>Develop teamwork and collaboration techniques for multi-author research projects, peer review processes, and academic publishing workflows.</p>
+                <span class="edu-coming-badge">Coming Q1 2027</span>
+            </div>
+            <div class="content-card edu-dash-card">
+                <div class="edu-icon-circle"><i class="fas fa-certificate"></i></div>
+                <h4>Certification Programs</h4>
+                <p>Earn recognized certificates in technical writing, research methodology, and documentation standards to boost your professional credentials.</p>
+                <span class="edu-coming-badge">Coming Q2 2027</span>
+            </div> 
+
+
+            
+        </div>
+
+        <!-- Learning Path -->
+        <div class="content-card reveal" style="margin-top: 20px;">
+            <h3 style="font-weight: 700; margin-bottom: 12px; color: #0f172a;">📚 Learning Path: From Beginner to Professional</h3>
+            <div class="steps-dash-grid">
+                <div class="step-dash-card">
+                    <div class="step-num-circle">1</div>
+                    <h4>Foundations</h4>
+                    <p>Basic formatting, grammar, and structure essentials for academic and professional writing.</p>
+                </div>
+                <div class="step-dash-card">
+                    <div class="step-num-circle">2</div>
+                    <h4>Intermediate</h4>
+                    <p>Citation management, advanced formatting, diagram integration, and technical terminology.</p>
+                </div>
+                <div class="step-dash-card">
+                    <div class="step-num-circle">3</div>
+                    <h4>Advanced</h4>
+                    <p>Research methodology, publication-ready documents, and professional certification preparation.</p>
+                </div>
+                <div class="step-dash-card">
+                    <div class="step-num-circle">4</div>
+                    <h4>Expert</h4>
+                    <p>Peer review, mentoring, and contribution to academic and industry knowledge bases.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+     TAB PANEL: VIRTUAL SUPPORT
+     ====================================================================== -->
+    <section id="tab-virtual-support" class="tab-panel">
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Virtual Support & Administrative Solutions</h2>
+                <span class="section-label-badge">24/7 Available</span>
+            </div>
+        </div>
+        <!-- NEW: EMIS Portal Updating & Account Creation -->
+<div class="content-card support-dash-card">
+    <div class="support-icon-circle"><img src="arm.jpg" alt="Gov"> </div>
+    <h4>EMIS Portal Updating &amp; Account Creation</h4>
+    <p>Professional assistance with Education Management Information System (EMIS) portal — school data updates, teacher account creation, learner registration, and compliance reporting for educational institutions.</p>
+    <a href="mailto:nasasiraelias@outlook.com?subject=EMIS%20Portal%20Service%20Request%20-%20Clarity%20Evaluations" class="support-pill-link">
+        <i class="fas fa-calendar-check"></i> Book Now
+    </a>
+</div>
+
+        <div class="support-card-grid reveal">
+            <div class="content-card support-dash-card">
+                <div class="support-icon-circle"><i class="fas fa-comments"></i></div>
+                <h4>Live Chat Assistance</h4>
+                <p>Connect instantly via WhatsApp or Telegram for quick formatting questions, order updates, and real-time guidance from our specialist team.</p>
+                <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations%2C%20I%20need%20support." target="_blank" class="support-pill-link">WhatsApp Chat <i class="fas fa-arrow-right"></i></a>
+                <a href="https://t.me/nasasiraelias" target="_blank" class="support-pill-link support-pill-secondary">Telegram <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="content-card support-dash-card">
+                <div class="support-icon-circle"><i class="fas fa-video"></i></div>
+                <h4>Virtual Consultation</h4>
+                <p>Schedule a one-on-one video session for in-depth guidance on complex documentation, research projects, or formatting challenges with screen sharing.</p>
+                <a href="mailto:nasasiraelias@outlook.com?subject=Virtual%20Consultation%20Request" class="support-pill-link">Book a Session <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="content-card support-dash-card">
+                <div class="support-icon-circle"><i class="fas fa-envelope-open-text"></i></div>
+                <h4>Email Ticket System</h4>
+                <p>Submit detailed inquiries and receive thorough written responses from our specialist team within 24 hours with full documentation support.</p>
+                <a href="mailto:nasasiraelias@outlook.com?subject=Clarity%20Evaluations%20Support%20Ticket" class="support-pill-link">Open Ticket <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="content-card support-dash-card">
+                <div class="support-icon-circle"><i class="fas fa-phone-alt"></i></div>
+                <h4>Direct Voice Line</h4>
+                <p>Call us directly for urgent matters, complex inquiries, or immediate assistance with your documentation and formatting needs.</p>
+                <a href="tel:+256771260553" class="support-pill-link support-pill-secondary">Call Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Contact Hub -->
+        <div class="reveal" style="margin-top: 20px;">
+            <div class="section-label-row">
+                <h2 class="section-label-title">All Contact Channels</h2>
+            </div>
+            <div class="content-card contact-hub-card">
+                <div class="contact-hub-grid">
+                    <a href="mailto:nasasiraelias@outlook.com?subject=Clarity%20Evaluations%20Inquiry" class="contact-hub-item">
+                        <img src="outlook.png" alt="Email" class="contact-hub-icon">
+                        <div class="contact-hub-text"><span class="contact-hub-label">Email Support</span><span class="contact-hub-value">nasasiraelias@outlook.com</span></div>
+                    </a>
+                    <a href="tel:+256771260553" class="contact-hub-item">
+                        <img src="phone.png" alt="Phone" class="contact-hub-icon">
+                        <div class="contact-hub-text"><span class="contact-hub-label">Direct Voice Line</span><span class="contact-hub-value">0771260553</span></div>
+                    </a>
+                    <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations" target="_blank" class="contact-hub-item">
+                        <img src="whatsapp.png" alt="WhatsApp" class="contact-hub-icon">
+                        <div class="contact-hub-text"><span class="contact-hub-label">WhatsApp Primary</span><span class="contact-hub-value">0771260553</span></div>
+                    </a>
+                    <a href="https://t.me/nasasiraelias" target="_blank" class="contact-hub-item">
+                        <img src="telegram.png" alt="Telegram" class="contact-hub-icon">
+                        <div class="contact-hub-text"><span class="contact-hub-label">Telegram Channel</span><span class="contact-hub-value">@nasasiraelias</span></div>
+                    </a>
+                    <a href="https://wa.me/256770486397?text=Hello%20Clarity%20Evaluations%20Team" target="_blank" class="contact-hub-item contact-hub-alternate">
+                        <img src="whatsapp.png" alt="Team" class="contact-hub-icon">
+                        <div class="contact-hub-text"><span class="contact-hub-label">Nabaasa Alozious (CTO)</span><span class="contact-hub-value">0770486397</span></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+     TAB PANEL: RESEARCH HUB — WORLD-CLASS RESEARCH LINKS
+     ====================================================================== -->
+    <section id="tab-research" class="tab-panel">
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Comprehensive Research Hub</h2>
+                <span class="section-label-badge">World-Class Tools & Databases</span>
+            </div>
+        </div>
+
+        <!-- Research Grid: Best Platforms in the World -->
+        <div class="content-card research-mega-card reveal">
+            <p class="research-intro-text">Access the world's most powerful research platforms, academic databases, and knowledge repositories — all curated in one place for your academic and professional success.</p>
+
+            <!-- Category: Academic Databases -->
+            <h4 class="research-category-title"><i class="fas fa-university"></i> Academic Databases & Search Engines</h4>
+            <div class="research-icon-grid">
+                <a href="https://scholar.google.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-graduation-cap"></i></div>
+                    <span class="research-icon-name">Google Scholar</span>
+                    <span class="research-icon-desc">Academic search engine</span>
+                </a>
+                <a href="https://www.scopus.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-database"></i></div>
+                    <span class="research-icon-name">Scopus</span>
+                    <span class="research-icon-desc">Abstract & citation database</span>
+                </a>
+                <a href="https://www.webofscience.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-globe"></i></div>
+                    <span class="research-icon-name">Web of Science</span>
+                    <span class="research-icon-desc">Multidisciplinary database</span>
+                </a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-heartbeat"></i></div>
+                    <span class="research-icon-name">PubMed</span>
+                    <span class="research-icon-desc">Biomedical literature</span>
+                </a>
+                <a href="https://www.jstor.org" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-book"></i></div>
+                    <span class="research-icon-name">JSTOR</span>
+                    <span class="research-icon-desc">Digital library</span>
+                </a>
+                <a href="https://www.sciencedirect.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-flask"></i></div>
+                    <span class="research-icon-name">ScienceDirect</span>
+                    <span class="research-icon-desc">Scientific research</span>
+                </a>
+            </div>
+
+            <!-- Category: Engineering & Technology -->
+            <h4 class="research-category-title"><i class="fas fa-cogs"></i> Engineering & Technology Platforms</h4>
+            <div class="research-icon-grid">
+                <a href="https://www.ieee.org" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-microchip"></i></div>
+                    <span class="research-icon-name">IEEE Xplore</span>
+                    <span class="research-icon-desc">Electrical & computing</span>
+                </a>
+                <a href="https://www.engineeringvillage.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-hard-hat"></i></div>
+                    <span class="research-icon-name">Engineering Village</span>
+                    <span class="research-icon-desc">Engineering database</span>
+                </a>
+                <a href="https://www.asce.org" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-building"></i></div>
+                    <span class="research-icon-name">ASCE Library</span>
+                    <span class="research-icon-desc">Civil engineering</span>
+                </a>
+                <a href="https://www.asme.org" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-tools"></i></div>
+                    <span class="research-icon-name">ASME Digital</span>
+                    <span class="research-icon-desc">Mechanical engineering</span>
+                </a>
+                <a href="https://www.sciencedirect.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-atom"></i></div>
+                    <span class="research-icon-name">SpringerLink</span>
+                    <span class="research-icon-desc">Scientific publisher</span>
+                </a>
+                <a href="https://www.nature.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-leaf"></i></div>
+                    <span class="research-icon-name">Nature</span>
+                    <span class="research-icon-desc">Scientific journal</span>
+                </a>
+            </div>
+
+            <!-- Category: Citation & Reference Management -->
+            <h4 class="research-category-title"><i class="fas fa-quote-right"></i> Citation & Reference Management</h4>
+            <div class="research-icon-grid">
+                <a href="https://www.zotero.org" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-folder-open"></i></div>
+                    <span class="research-icon-name">Zotero</span>
+                    <span class="research-icon-desc">Free reference manager</span>
+                </a>
+                <a href="https://www.mendeley.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-users"></i></div>
+                    <span class="research-icon-name">Mendeley</span>
+                    <span class="research-icon-desc">Reference & collaboration</span>
+                </a>
+                <a href="https://endnote.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-star"></i></div>
+                    <span class="research-icon-name">EndNote</span>
+                    <span class="research-icon-desc">Professional reference tool</span>
+                </a>
+                <a href="https://www.citavi.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-tasks"></i></div>
+                    <span class="research-icon-name">Citavi</span>
+                    <span class="research-icon-desc">Knowledge management</span>
+                </a>
+                <a href="https://paperpile.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-cloud"></i></div>
+                    <span class="research-icon-name">Paperpile</span>
+                    <span class="research-icon-desc">Cloud-based manager</span>
+                </a>
+                <a href="https://www.refworks.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-bookmark"></i></div>
+                    <span class="research-icon-name">RefWorks</span>
+                    <span class="research-icon-desc">Web-based citation</span>
+                </a>
+            </div>
+
+            <!-- Category: Writing & Formatting -->
+            <h4 class="research-category-title"><i class="fas fa-pencil-alt"></i> Writing & Formatting Tools</h4>
+            <div class="research-icon-grid">
+                <a href="https://www.overleaf.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-code"></i></div>
+                    <span class="research-icon-name">Overleaf</span>
+                    <span class="research-icon-desc">LaTeX editor</span>
+                </a>
+                <a href="https://www.grammarly.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-check-double"></i></div>
+                    <span class="research-icon-name">Grammarly</span>
+                    <span class="research-icon-desc">Writing assistant</span>
+                </a>
+                <a href="https://apastyle.apa.org" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-file-alt"></i></div>
+                    <span class="research-icon-name">APA Style Hub</span>
+                    <span class="research-icon-desc">Official APA guide</span>
+                </a>
+                <a href="https://owl.purdue.edu" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-owl"></i></div>
+                    <span class="research-icon-name">Purdue OWL</span>
+                    <span class="research-icon-desc">Writing lab</span>
+                </a>
+                <a href="https://www.hemingwayapp.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-text-height"></i></div>
+                    <span class="research-icon-name">Hemingway Editor</span>
+                    <span class="research-icon-desc">Readability tool</span>
+                </a>
+                <a href="https://www.camscanner.com" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-camera"></i></div>
+                    <span class="research-icon-name">CamScanner</span>
+                    <span class="research-icon-desc">Document scanning</span>
+                </a>
+            </div>
+        <!-- Category: Medical Research — World's Largest Medical Databases -->
+<h4 class="research-category-title"><i class="fas fa-heartbeat"></i> Medical & Life Sciences Research</h4>
+<div class="research-icon-grid">
+    <a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-dna"></i></div>
+        <span class="research-icon-name">PubMed</span>
+        <span class="research-icon-desc">NIH · 36M+ citations</span>
+    </a>
+    <a href="https://www.cochranelibrary.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-balance-scale"></i></div>
+        <span class="research-icon-name">Cochrane Library</span>
+        <span class="research-icon-desc">Evidence-based reviews</span>
+    </a>
+    <a href="https://clinicaltrials.gov" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-clipboard-list"></i></div>
+        <span class="research-icon-name">ClinicalTrials.gov</span>
+        <span class="research-icon-desc">Global trial registry</span>
+    </a>
+    <a href="https://www.who.int/health-topics" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-globe-americas"></i></div>
+        <span class="research-icon-name">WHO Health Topics</span>
+        <span class="research-icon-desc">Global health authority</span>
+    </a>
+    <a href="https://www.embase.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-microscope"></i></div>
+        <span class="research-icon-name">Embase</span>
+        <span class="research-icon-desc">Biomedical database</span>
+    </a>
+    <a href="https://www.bmj.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-stethoscope"></i></div>
+        <span class="research-icon-name">BMJ</span>
+        <span class="research-icon-desc">British Medical Journal</span>
+    </a>
+    <a href="https://www.thelancet.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-journal-whills"></i></div>
+        <span class="research-icon-name">The Lancet</span>
+        <span class="research-icon-desc">Premier medical journal</span>
+    </a>
+    <a href="https://www.nejm.org" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-user-md"></i></div>
+        <span class="research-icon-name">NEJM</span>
+        <span class="research-icon-desc">New England Journal of Medicine</span>
+    </a>
+    <a href="https://www.medscape.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-pills"></i></div>
+        <span class="research-icon-name">Medscape</span>
+        <span class="research-icon-desc">Clinical reference</span>
+    </a>
+    <a href="https://www.mayoclinic.org" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-hospital"></i></div>
+        <span class="research-icon-name">Mayo Clinic</span>
+        <span class="research-icon-desc">Clinical expertise</span>
+    </a>
+    <a href="https://www.cdc.gov" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-shield-virus"></i></div>
+        <span class="research-icon-name">CDC</span>
+        <span class="research-icon-desc">Disease control &amp; prevention</span>
+    </a>
+    <a href="https://www.nih.gov" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><i class="fas fa-flask"></i></div>
+        <span class="research-icon-name">NIH</span>
+        <span class="research-icon-desc">National Institutes of Health</span>
+    </a>
+</div>
+
+             <!-- Category: AI Research — Most Used AI Platforms in the World -->
+<h4 class="research-category-title"><i class="fas fa-robot"></i> Artificial Intelligence Research &amp; Tools</h4>
+<div class="research-icon-grid">
+    <a href="https://chat.openai.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><img src="chatgpt.png" alt="ChatGPT"> </div>
+        <span class="research-icon-name">ChatGPT</span>
+        <span class="research-icon-desc">OpenAI · Conversational AI</span>
+    </a>
+    <a href="https://gemini.google.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><img src="gemini.jpg" alt="Gemini"> </div>
+        <span class="research-icon-name">Gemini</span>
+        <span class="research-icon-desc">Google DeepMind AI</span>
+    </a>
+    <a href="https://claude.ai" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><img src="claude.jpg" alt="claude"> </div>
+        <span class="research-icon-name">Claude</span>
+        <span class="research-icon-desc">Anthropic · Research AI</span>
+    </a>
+    <a href="https://www.perplexity.ai" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><img src="perplexity.jpg" alt="perplexity"> </div>
+        <span class="research-icon-name">Perplexity AI</span>
+        <span class="research-icon-desc">AI-powered research engine</span>
+    </a>
+    <a href="https://www.meta.ai" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><img src="meta.jpg" alt="meta"> </div>
+        <span class="research-icon-name">Meta AI</span>
+        <span class="research-icon-desc">Llama · Open source AI</span>
+    </a>
+    <a href="https://copilot.microsoft.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><img src="copilot.jpg" alt="copilot"> </div>
+        <span class="research-icon-name">Microsoft Copilot</span>
+        <span class="research-icon-desc">GPT-4 integrated</span>
+    </a>
+    <a href="https://huggingface.co" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><img src="huggingface.png" alt="Hugging Face"> </div>
+        <span class="research-icon-name">Hugging Face</span>
+        <span class="research-icon-desc">AI model repository</span>
+    </a>
+    <a href="https://www.deepseek.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><img src="deepseek.png" alt="DeepSeek"> </div>
+        <span class="research-icon-name">DeepSeek</span>
+        <span class="research-icon-desc">Advanced reasoning AI</span>
+    </a>
+    <a href="https://www.anthropic.com" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"><img src="anthropic.jpg" alt="Anthropic"> </div>
+        <span class="research-icon-name">Anthropic</span>
+        <span class="research-icon-desc">AI safety research</span>
+    </a>
+    <a href="https://openai.com/research" target="_blank" class="research-icon-item">
+        <div class="research-icon-circle"> <img src="chatgpt.png" alt="ChatGPT"> </div>
+        <span class="research-icon-name">OpenAI Research</span>
+        <span class="research-icon-desc">Frontier AI papers</span>
+    </a>
+</div>
+
+            <!-- Category: Open Access Repositories -->
+            <h4 class="research-category-title"><i class="fas fa-lock-open"></i> Open Access Repositories</h4>
+            <div class="research-icon-grid">
+                <a href="https://arxiv.org" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-infinity"></i></div>
+                    <span class="research-icon-name">arXiv</span>
+                    <span class="research-icon-desc">Preprint repository</span>
+                </a>
+                <a href="https://doaj.org" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-door-open"></i></div>
+                    <span class="research-icon-name">DOAJ</span>
+                    <span class="research-icon-desc">Open access journals</span>
+                </a>
+                <a href="https://www.core.ac.uk" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-search-plus"></i></div>
+                    <span class="research-icon-name">CORE</span>
+                    <span class="research-icon-desc">Aggregator</span>
+                </a>
+                <a href="https://www.base-search.net" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-search"></i></div>
+                    <span class="research-icon-name">BASE</span>
+                    <span class="research-icon-desc">Academic search</span>
+                </a>
+                <a href="https://www.semanticscholar.org" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-brain"></i></div>
+                    <span class="research-icon-name">Semantic Scholar</span>
+                    <span class="research-icon-desc">AI-powered research</span>
+                </a>
+                <a href="https://www.researchgate.net" target="_blank" class="research-icon-item">
+                    <div class="research-icon-circle"><i class="fas fa-network-wired"></i></div>
+                    <span class="research-icon-name">ResearchGate</span>
+                    <span class="research-icon-desc">Research network</span>
+                </a>
+            </div>
+
+            <!-- Category: Document Downloads -->
+ <h4 class="research-category-title"><i class="fas fa-download"></i> Clarity Document Library</h4>
+<div class="research-link-list">
+    <!-- Clarity Research Engineering Books -->
+    <div class="research-link-item research-order-item">
+        <span class="rl-icon">📚</span>
+        <div class="rl-text">
+            <span class="rl-main">Clarity Research Engineering Books</span>
+            <span class="rl-sub">Comprehensive engineering reference textbooks covering Electrical, Civil, and Mechanical disciplines — curated for students and practicing engineers.</span>
+        </div>
+        <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations%2C%20I%20would%20like%20to%20order%20Clarity%20Research%20Engineering%20Books." target="_blank" class="research-order-btn">
+            <i class="fab fa-whatsapp"></i> Order Now
+        </a>
+    </div>
+
+    <!-- Clarity Engineering Mathematics Books -->
+    <div class="research-link-item research-order-item">
+        <span class="rl-icon">📐</span>
+        <div class="rl-text">
+            <span class="rl-main">Clarity Engineering Mathematics Books</span>
+            <span class="rl-sub">Advanced engineering mathematics resources — calculus, linear algebra, differential equations, and numerical methods tailored for engineering applications.</span>
+        </div>
+        <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations%2C%20I%20would%20like%20to%20order%20Clarity%20Engineering%20Mathematics%20Books." target="_blank" class="research-order-btn">
+            <i class="fab fa-whatsapp"></i> Order Now
+        </a>
+    </div>
+
+    <!-- Clarity Coding Tips -->
+    <div class="research-link-item research-order-item">
+        <span class="rl-icon">💻</span>
+        <div class="rl-text">
+            <span class="rl-main">Clarity Coding Tips &amp; Technical Mentorship</span>
+            <span class="rl-sub">Schedule a one-on-one conversation with our technical team for coding guidance, debugging help, and programming career advice.</span>
+        </div>
+        <a href="mailto:nasasiraelias@outlook.com?subject=Schedule%20Coding%20Tips%20Conversation%20-%20Clarity%20Evaluations" target="_blank" class="research-order-btn research-email-btn">
+            <i class="fas fa-calendar-alt"></i> Schedule Conversation
+        </a>
+    </div>
+</div>
+
+    </section>
+
+    <!-- ======================================================================
+     TAB PANEL: PRICING
+     ====================================================================== -->
+    <section id="tab-pricing" class="tab-panel">
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Internship and Industrial Training Documentation Packages</h2>
+                <span class="section-label-badge">Balance: UGX 2,000 Only</span>
+            </div>
+        </div>
+
+        <!-- Countdown -->
+        <div class="content-card countdown-dashboard-card reveal">
+            <div class="countdown-header">
+                <i class="fas fa-hourglass-half"></i>
+                <h3>June/July Report Portal Closing In:</h3>
+            </div>
+            <div class="countdown-grid-dash">
+                <div class="count-cell"><span id="weeks" class="count-num">00</span><span class="count-label">Weeks</span></div>
+                <div class="count-cell"><span id="days" class="count-num">00</span><span class="count-label">Days</span></div>
+                <div class="count-cell"><span id="hours" class="count-num">00</span><span class="count-label">Hours</span></div>
+                <div class="count-cell"><span id="minutes" class="count-num">00</span><span class="count-label">Mins</span></div>
+                <div class="count-cell"><span id="seconds" class="count-num">00</span><span class="count-label">Secs</span></div>
+            </div>
+            <p class="countdown-urgency-note">Secure your slot before the portal closes. Late submissions may not be accepted.</p>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-card-row reveal">
+            <div class="content-card pricing-dash-card">
+                <span class="pricing-badge pricing-badge-blue">Standard Speed</span>
+                <h3>Ordinary Package</h3>
+                <div class="pricing-amount">UGX 10,000</div>
+                <p class="pricing-time">🕒 Delivery: 3 to 4 Days</p>
+                <p class="pricing-deposit">Upfront Deposit: <strong>UGX 8,000</strong></p>
+                <a href="tel:*165*1*1*0771260553*8000%23" class="momo-btn-chip">💰 One-Tap MTN Deposit (8K)</a>
+            </div>
+            <div class="content-card pricing-dash-card pricing-premium">
+                <span class="pricing-badge pricing-badge-red">Most Popular</span>
+                <h3>Premium Express</h3>
+                <div class="pricing-amount">UGX 13,000</div>
+                <p class="pricing-time">🔥 Delivery: Within 24 Hours</p>
+                <p class="pricing-deposit">Upfront Deposit: <strong>UGX 11,000</strong></p>
+                <a href="tel:*165*1*1*0771260553*11000%23" class="momo-btn-chip momo-premium-chip">⚡ One-Tap MTN Deposit (11K)</a>
+            </div>
+        </div>
+        <div class="content-card fallback-mini reveal">
+            <p><strong>⚠️ Phone Blocking Auto-Dial?</strong> Send manually to <strong>0771260553</strong> (MTN Mobile Money) or use our Centenary bank account. Verify: <em>NASASIRA ELIAS</em></p>
+        </div>
+
+        <!-- Portal -->
+        <div class="content-card portal-dash-card reveal">
+            <div class="portal-dash-inner">
+                <div class="portal-info">
+                    <h3><i class="fas fa-upload"></i> Intake Submission Portal</h3>
+                    <p>After deposit, copy your Transaction ID and upload your PDF through our secure Form.</p>
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSegPFMZ1gJ74wu0hW6HOcVoQbpj_2hZgZEgw79OPoDfitKPmQ/viewform?usp=publish-editor" target="_blank" class="btn-portal-pill">Open Form <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+     TAB PANEL: CLARITY-LITE — STUDENT SERVICES
+     ====================================================================== -->
+    <section id="tab-clarity-lite" class="tab-panel">
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Clarity-Lite Student Services</h2>
+                <span class="section-label-badge">For Students</span>
+            </div>
+        </div>
+
+        <!-- Student Hero -->
+        <div class="content-card hero-dashboard-card reveal" style="background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);">
+            <div class="card-badge badge-independence">
+                <i class="fas fa-graduation-cap"></i> Internship & Industrial Training Reports
+            </div>
+            <h1 class="dashboard-hero-title" style="font-size: 1.6rem;">
+                Welcome to <span class="text-accent">Clarity-Lite</span> Student Services
+            </h1>
+            <p class="dashboard-hero-desc">
+                The original Clarity Evaluations experience — now streamlined. We prepare professional Real life project, internship and industrial training reports for students across all engineering disciplines. Fast, affordable, and guaranteed to meet institutional standards.❔Are you from other courses? Let us know.
+            </p>
+        </div>
+
+        <!-- Transformation -->
+        <div class="transformation-row reveal">
+            <div class="content-card transform-card transform-before">
+                <div class="transform-icon"><i class="fas fa-times-circle"></i></div>
+                <h4>The Raw Draft</h4>
+                <p>❌ Messy handwritten logbook photos sent scattered across chat — inconsistent and at risk of rejection.</p>
+            </div>
+            <div class="content-card transform-card transform-after">
+                <div class="transform-icon"><i class="fas fa-check-circle"></i></div>
+                <h4>The Clarity Standard</h4>
+                <p>✨ A perfectly typeset, professional, print-ready engineering document — guaranteed acceptance.</p>
+            </div>
+        </div>
+
+        <!-- Steps -->
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">How to Order — 4 Simple Steps</h2>
+            </div>
+            <div class="steps-dash-grid">
+                <div class="content-card step-dash-card">
+                    <div class="step-num-circle">1</div>
+                    <h4>Compile to PDF</h4>
+                    <p>Use CamScanner or Adobe Scan to convert your handwritten logbook pages into one clear PDF.</p>
+                </div>
+                <div class="content-card step-dash-card">
+                    <div class="step-num-circle">2</div>
+                    <h4>Pay Deposit</h4>
+                    <p>Use our One-Tap Mobile Money triggers to instantly secure your formatting slot Or our Centenary Bank account (Available inbox)</p>
+                </div>
+                <div class="content-card step-dash-card">
+                    <div class="step-num-circle">3</div>
+                    <h4>Submit Details</h4>
+                    <p>Fill out the official Intake  Form with your registration data and upload your PDF together with internship photos and Payment transaction ID .</p>
+                </div>
+                <div class="content-card step-dash-card">
+                    <div class="step-num-circle">4</div>
+                    <h4>Clear Balance</h4>
+                    <p>Review your watermarked draft, clear UGX 2,000 balance, and unlock your clean files.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Student FAQs</h2>
+            </div>
+            <div class="content-card faq-dash-card">
+                <div class="faq-dash-list">
+                    <div class="faq-item"><h4>What if my handwriting is hard to read?</h4><p>As long as captured clearly under bright light and written flat, our team can decode it. Number your pages sequentially.</p></div>
+                    <div class="faq-item"><h4>How do I know my work is complete?</h4><p>We send a heavily watermarked PDF draft. You verify, pay UGX 2,000 balance, and receive your clean PDF and editable Word file.</p></div>
+                    <div class="faq-item"><h4>What engineering fields do you cover?</h4><p>Electrical, Civil, and Mechanical Engineering — each with unique technical language.If you are offering a different course, please contact us</p></div>
+                    <div class="faq-item"><h4>What if my supervisor requests corrections?</h4><p>100% free structural revisions for up to 3 days after delivery.</p></div>
+                    <div class="faq-item"><h4>Are these reports generated by AI bots?</h4><p>No. Every page is reviewed and formatted by our human team for academic compliance.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+     TAB PANEL: TERMS OF SERVICE
+     ====================================================================== -->
+    <section id="tab-terms" class="tab-panel">
+        <div class="content-card reveal">
+            <h2 style="font-weight: 800; color: #0f172a; margin-bottom: 20px;"><i class="fas fa-file-contract" style="color: #2563eb;"></i> Terms of Service</h2>
+            <p style="color: #64748b; margin-bottom: 16px;">Last Updated: June 2026</p>
+            <div style="color: #334155; line-height: 1.8; font-size: 0.9rem;">
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">1. Acceptance of Terms</h4>
+                <p>By accessing or using Clarity Evaluations services, you agree to be bound by these Terms of Service. If you do not agree, please discontinue use immediately.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">2. Service Description</h4>
+                <p>Clarity Evaluations provides professional documentation, education, virtual support, and research hub services as an independent platform. We reserve the right to modify or discontinue any service with reasonable notice.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">3. User Responsibilities</h4>
+                <p>Users must provide accurate information, respect intellectual property rights, and use our services for lawful purposes only. Any misuse may result in service termination.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">4. Payment & Refunds</h4>
+                <p>Deposits secure your service slot. Full balances must be cleared before final delivery. Refund policies are outlined per service package.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">5. Intellectual Property</h4>
+                <p>All content delivered remains the intellectual property of the client. Clarity Evaluations retains rights to methodologies and templates used in processing.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">6. Limitation of Liability</h4>
+                <p>Clarity Evaluations is not liable for indirect damages arising from service use. Our liability is limited to the amount paid for the specific service.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">7. Contact</h4>
+                <p>For questions about these Terms, contact <a href="mailto:nasasiraelias@outlook.com">nasasiraelias@outlook.com</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+     TAB PANEL: PRIVACY POLICY
+     ====================================================================== -->
+    <section id="tab-privacy" class="tab-panel">
+        <div class="content-card reveal">
+            <h2 style="font-weight: 800; color: #0f172a; margin-bottom: 20px;"><i class="fas fa-shield-alt" style="color: #2563eb;"></i> Privacy Policy</h2>
+            <p style="color: #64748b; margin-bottom: 16px;">Last Updated: June 2026</p>
+            <div style="color: #334155; line-height: 1.8; font-size: 0.9rem;">
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">1. Information We Collect</h4>
+                <p>We collect only necessary information: name, contact details, academic institution, and uploaded documents required to provide our documentation services.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">2. How We Use Information</h4>
+                <p>Your data is used exclusively to deliver requested services, communicate order updates, and improve our platform. We never sell or share your personal data.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">3. Data Security</h4>
+                <p>We implement industry-standard security measures including encrypted communications, secure storage, and access controls to protect your information.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">4. Third-Party Services</h4>
+                <p>We use Google Forms for intake submissions and MTN Mobile Money for payments. Please review their respective privacy policies.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">5. Data Retention</h4>
+                <p>Your documents are retained for 90 days after delivery for revision purposes, then permanently deleted unless you request otherwise.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">6. Your Rights</h4>
+                <p>You may request access, correction, or deletion of your personal data at any time by contacting us.</p>
+                <h4 style="color: #0f172a; margin: 20px 0 10px;">7. Contact</h4>
+                <p>For privacy concerns, contact <a href="mailto:nasasiraelias@outlook.com">nasasiraelias@outlook.com</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+     TAB PANEL: CONTACT US
+     ====================================================================== -->
+    <section id="tab-contact" class="tab-panel">
+        <div class="reveal">
+            <div class="section-label-row">
+                <h2 class="section-label-title">Contact Us</h2>
+            </div>
+        </div>
+        <div class="content-card reveal">
+            <p style="color: #334155; margin-bottom: 20px;">We're here to help. Reach out through any of the channels below and we'll respond promptly.</p>
+            <div class="contact-hub-grid" style="grid-template-columns: 1fr;">
+                <a href="mailto:nasasiraelias@outlook.com?subject=Clarity%20Evaluations%20Inquiry" class="contact-hub-item">
+                    <img src="outlook.png" alt="Email" class="contact-hub-icon">
+                    <div class="contact-hub-text"><span class="contact-hub-label">Email Support</span><span class="contact-hub-value">nasasiraelias@outlook.com</span></div>
+                </a>
+                <a href="tel:+256771260553" class="contact-hub-item">
+                    <img src="phone.png" alt="Phone" class="contact-hub-icon">
+                    <div class="contact-hub-text"><span class="contact-hub-label">Direct Voice Line</span><span class="contact-hub-value">0771260553</span></div>
+                </a>
+                <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations" target="_blank" class="contact-hub-item">
+                    <img src="whatsapp.png" alt="WhatsApp" class="contact-hub-icon">
+                    <div class="contact-hub-text"><span class="contact-hub-label">WhatsApp</span><span class="contact-hub-value">0771260553</span></div>
+                </a>
+                <a href="https://t.me/nasasiraelias" target="_blank" class="contact-hub-item">
+                    <img src="telegram.png" alt="Telegram" class="contact-hub-icon">
+                    <div class="contact-hub-text"><span class="contact-hub-label">Telegram</span><span class="contact-hub-value">@nasasiraelias</span></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom spacer -->
+    <div class="bottom-nav-spacer"></div>
+
+</main>
+
+<!-- ==========================================================================
+   PERSISTENT BOTTOM NAVIGATION — ICONS + WORDS
+   ========================================================================== -->
+<nav class="bottom-nav-bar">
+    <a href="#" class="bottom-nav-item active" data-nav="home">
+        <i class="fas fa-home"></i>
+        <span>Home</span>
+    </a>
+    <a href="#" class="bottom-nav-item" data-nav="documentation">
+        <i class="fas fa-file-alt"></i>
+        <span>Documentation</span>
+    </a>
+    <a href="#" class="bottom-nav-item" data-nav="education">
+        <i class="fas fa-graduation-cap"></i>
+        <span>Education</span>
+    </a>
+    <a href="#" class="bottom-nav-item" data-nav="virtual-support">
+        <i class="fas fa-headset"></i>
+        <span>Support</span>
+    </a>
+    <a href="#" class="bottom-nav-item" data-nav="research">
+        <i class="fas fa-flask"></i>
+        <span>Research</span>
+    </a>
+    <a href="#" class="bottom-nav-item" data-nav="pricing">
+        <i class="fas fa-tag"></i>
+        <span>Prices</span>
+    </a>
+</nav>
+
+<!-- ==========================================================================
+   IMAGE LIGHTBOX MODAL
+   ========================================================================== -->
+<div id="gallery-modal" class="modal-preview">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modal-target-img" alt="Enlarged Preview">
+</div>
+
+<!-- ==========================================================================
+   FLOATING WHATSAPP CHAT
+   ========================================================================== -->
+<div class="floating-fab-chat">
+    <a href="https://wa.me/256771260553?text=Hello%20Clarity%20Evaluations" target="_blank" class="fab-chat-btn" title="Chat on WhatsApp">
+        <img src="whatsapp.png" alt="WhatsApp" class="fab-chat-icon">
+    </a>
+</div>
+
+<!-- ==========================================================================
+   SCRIPTS
+   ========================================================================== -->
+<script src="kweerajava.js" defer></script>
+
+</body>
+</html>
